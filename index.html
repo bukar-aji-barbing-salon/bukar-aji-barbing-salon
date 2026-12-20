@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bukar Aji Barbing Salon | Kano</title>
+
+<meta name="description" content="Bukar Aji Barbing Salon, Hadejia Road, Yankaba Market, Kano. Professional haircuts and grooming. Book through WhatsApp.">
+<meta name="theme-color" content="#101010">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --gold: #d6ad60;
+    --light-gold: #f0d18e;
+    --black: #101010;
+    --dark: #171717;
+    --card: #1e1e1e;
+    --muted: #aaa;
+    --white: #f8f5ef;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 95px;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+.gold {
+    color: var(--gold);
+}
+
+.section {
+    padding: 85px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.section-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 5vw, 44px);
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    max-width: 550px;
+    margin: auto;
+    font-size: 15px;
+}
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 14px 24px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: .25s;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: #151515;
+}
+
+.btn-gold:hover {
+    background: var(--light-gold);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+.btn-outline:hover {
+    background: var(--gold);
+    color: #111;
+}
+
+:focus-visible {
+    outline: 3px solid var(--light-gold);
+    outline-offset: 4px;
+}
+
+/* HEADER */
+
+header {
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 82px;
+    background: rgba(15,15,15,.97);
+    border-bottom: 1px solid rgba(214,173,96,.2);
+}
+
+.navbar {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.logo small {
+    display: block;
+    font-family: "DM Sans", sans-serif;
+    font-size: 9px;
+    color: var(--gold);
+    letter-spacing: 3px;
+    margin-top: 4px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 13px;
+    color: #ddd;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.menu-btn {
+    display: none;
+    width: 46px;
+    height: 46px;
+    background: transparent;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 4px;
+    font-size: 25px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 720px;
+    height: min(850px, 100svh);
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-top: 82px;
+    background: #171717;
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: .48;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(8,8,8,.97),
+        rgba(8,8,8,.83),
+        rgba(8,8,8,.4)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 680px;
+    padding: 65px 0;
+}
+
+.hero-label {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(43px, 7vw, 76px);
+    line-height: 1.12;
+    margin: 22px 0;
+}
+
+.hero p {
+    max-width: 520px;
+    color: #ddd;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.hero-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 38px;
+    color: #ddd;
+    font-size: 13px;
+}
+
+.hero-details strong {
+    color: var(--gold);
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-image {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.about-text h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    line-height: 1.2;
+    margin: 14px 0 20px;
+}
+
+.about-text p {
+    color: var(--muted);
+    margin-bottom: 17px;
+    font-size: 15px;
+}
+
+.about-tag {
+    color: var(--gold);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+/* SERVICES AND PRICES */
+
+.services {
+    background: #151515;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: var(--card);
+    padding: 28px 24px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.service-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+}
+
+.service-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.price {
+    display: block;
+    color: var(--gold);
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.service-card a {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* EXPERIENCE */
+
+.experience {
+    padding: 65px 0;
+    background: linear-gradient(110deg,#292016,#17130e);
+    border-top: 1px solid #4a3921;
+    border-bottom: 1px solid #4a3921;
+    text-align: center;
+}
+
+.experience h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(27px,5vw,42px);
+    margin-bottom: 12px;
+}
+
+.experience p {
+    color: #c9c1b4;
+    margin-bottom: 25px;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 16px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.025);
+}
+
+.gallery-note {
+    color: var(--muted);
+    font-size: 12px;
+    text-align: center;
+    margin-top: 18px;
+}
+
+/* BARBERS */
+
+.barber-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    max-width: 750px;
+    margin: auto;
+}
+
+.barber-card {
+    background: var(--card);
+    border: 1px solid #333;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.barber-card h3 {
+    color: var(--gold);
+    font-family: "Playfair Display",serif;
+    font-size: 25px;
+}
+
+.barber-card p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 8px 0 18px;
+}
+
+/* BOOKING */
+
+.booking {
+    background: #151515;
+}
+
+.booking-wrapper {
+    max-width: 760px;
+    margin: auto;
+    background: var(--card);
+    border: 1px solid #353535;
+    padding: 35px;
+    border-radius: 6px;
+}
+
+.booking-wrapper > p {
+    color: var(--muted);
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group.full {
+    grid-column: 1/-1;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.required {
+    color: var(--gold);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    background: #111;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 4px;
+    padding: 14px;
+    font-size: 16px;
+    color-scheme: dark;
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+.form-message {
+    margin: 15px 0;
+    font-size: 14px;
+    color: var(--light-gold);
+    overflow-wrap: anywhere;
+}
+
+.form-message a {
+    display: inline-block;
+    margin-top: 8px;
+    text-decoration: underline;
+}
+
+.booking-submit {
+    width: 100%;
+    margin-top: 5px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #151515;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+.contact-info {
+    display: grid;
+    gap: 15px;
+}
+
+.contact-card {
+    background: var(--card);
+    padding: 22px;
+    border: 1px solid #333;
+    border-radius: 5px;
+}
+
+.contact-card h3 {
+    color: var(--gold);
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.contact-card p {
+    color: var(--muted);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.contact-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 14px;
+}
+
+.contact-actions a {
+    font-size: 12px;
+    padding: 9px 13px;
+    border-radius: 3px;
+    background: #292929;
+    color: var(--gold);
+}
+
+.map-card {
+    min-height: 350px;
+    border: 1px solid #383838;
+    border-radius: 5px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(145deg,#29231a,#171717);
+}
+
+.map-card .pin {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.map-card h3 {
+    font-family: "Playfair Display",serif;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.map-card p {
+    color: var(--muted);
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0a0a0a;
+    padding: 40px 0;
+    text-align: center;
+    border-top: 1px solid #292929;
+}
+
+footer .logo {
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* FLOATING WHATSAPP */
+
+.whatsapp-float {
+    position: fixed;
+    right: 22px;
+    bottom: calc(22px + env(safe-area-inset-bottom));
+    width: 58px;
+    height: 58px;
+    background: #087c43;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    z-index: 900;
+    box-shadow: 0 5px 20px rgba(0,0,0,.4);
+}
+
+.whatsapp-float svg {
+    width: 29px;
+    height: 29px;
+    fill: white;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:960px) {
+    .menu-btn {
+        display: block;
+        cursor: pointer;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #111;
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        border-bottom: 1px solid #333;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        padding: 12px 0;
+        border-bottom: 1px solid #292929;
+    }
+
+    .nav-links li:last-child {
+        border: 0;
+    }
+}
+
+@media(max-width:700px) {
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        height: 320px;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:550px) {
+    header {
+        height: 72px;
+    }
+
+    html {
+        scroll-padding-top: 82px;
+    }
+
+    .hero {
+        min-height: 650px;
+        height: min(750px,100svh);
+        padding-top: 72px;
+    }
+
+    .hero::after {
+        background: rgba(5,5,5,.78);
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .hero-details {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .service-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 260px;
+    }
+
+    .barber-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .booking-wrapper {
+        padding: 23px 17px;
+    }
+
+    footer {
+        padding-bottom: 100px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *,*::before,*::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<a href="#main" id="skipLink"
+style="position:absolute;left:-9999px;top:10px;background:#d6ad60;color:#111;padding:12px;z-index:2000;">
+Skip to content
+</a>
+
+<header>
+<nav class="navbar container">
+
+    <a href="#home" class="logo">
+        BUKAR AJI
+        <small>BARBING SALON</small>
+    </a>
+
+    <button class="menu-btn" id="menuBtn"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="navLinks">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services & Prices</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#booking">Book Appointment</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<img class="hero-image"
+src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1400&q=85"
+alt=""
+fetchpriority="high">
+
+<div class="container">
+<div class="hero-content">
+
+<span class="hero-label">The Art of a Perfect Cut</span>
+
+<h1>
+Look Sharp.<br>
+Feel <span class="gold">Confident.</span>
+</h1>
+
+<p>
+A fresh cut makes a statement. Experience professional
+grooming, clean styles and quality service at
+Bukar Aji Barbing Salon.
+</p>
+
+<div class="hero-buttons">
+<a href="#booking" class="btn btn-gold">Book Appointment</a>
+<a href="#services" class="btn btn-outline">View Our Prices</a>
+</div>
+
+<div class="hero-details">
+<span>📍 <strong>Location:</strong> Yankaba Market, Kano</span>
+<span>🕒 <strong>Hours:</strong> 9:00 AM – 9:00 PM</span>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+
+<div class="container about-grid">
+
+<div>
+<img class="about-image"
+src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1000&q=85"
+alt="Barber working on a haircut"
+loading="lazy">
+</div>
+
+<div class="about-text">
+
+<span class="about-tag">Welcome to Bukar Aji</span>
+
+<h2>More Than Just a <span class="gold">Haircut.</span></h2>
+
+<p>
+At Bukar Aji Barbing Salon, we believe every customer
+deserves a clean, confident and comfortable grooming
+experience.
+</p>
+
+<p>
+Whether you want a low cut, fade style, kids cut or
+hair treatment, our team is ready to serve you.
+</p>
+
+<p>
+Visit us at Hadejia Road, Yankaba Market, Kano State.
+</p>
+
+<a href="#booking" class="btn btn-gold">Book Your Visit</a>
+
+</div>
+</div>
+</section>
+
+<!-- SERVICES AND PRICES -->
+
+<section class="section services" id="services">
+
+<div class="container">
+
+<div class="section-heading">
+<span>Our Price List</span>
+<h2>Services & <span class="gold">Prices</span></h2>
+<p>Quality grooming at affordable prices.</p>
+</div>
+
+<div class="service-grid">
+
+<div class="service-card">
+<div class="service-icon">✂️</div>
+<h3>Low Cut</h3>
+<p>A neat and clean low haircut.</p>
+<span class="price">₦700</span>
+<a href="#booking" data-service="Low Cut — ₦700">BOOK NOW →</a>
+</div>
+
+<div class="service-card">
+<div class="service-icon">💈</div>
+<h3>Fade Style</h3>
+<p>Professional fade haircut.</p>
+<span class="price">₦1,000</span>
+<a href="#booking" data-service="Fade Style — ₦1,000">BOOK NOW →</a>
+</div>
+
+<div class="service-card">
+<div class="service-icon">👦</div>
+<h3>Kids Cut</h3>
+<p>Clean and stylish haircut for kids.</p>
+<span class="price">₦600</span>
+<a href="#booking" data-service="Kids Cut — ₦600">BOOK NOW →</a>
+</div>
+
+<div class="service-card">
+<div class="service-icon">💇</div>
+<h3>Fade Style</h3>
+<p>Fade style haircut.</p>
+<span class="price">₦700</span>
+<a href="#booking" data-service="Fade Style — ₦700">BOOK NOW →</a>
+</div>
+
+<div class="service-card">
+<div class="service-icon">🧴</div>
+<h3>Hair Treatment / Anti-Dandruff Treatment</h3>
+<p>Hair treatment and anti-dandruff care.</p>
+<span class="price">₦1,000</span>
+<a href="#booking" data-service="Hair Treatment / Anti-Dandruff Treatment — ₦1,000">BOOK NOW →</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section class="experience">
+<div class="container">
+
+<h2>Your Style. Your <span class="gold">Confidence.</span></h2>
+
+<p>Come in for a fresh look. Leave feeling confident.</p>
+
+<a href="#booking" class="btn btn-gold">Reserve Your Appointment</a>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="section" id="gallery">
+
+<div class="container">
+
+<div class="section-heading">
+<span>Style Inspiration</span>
+<h2>Our <span class="gold">Gallery</span></h2>
+<p>Explore haircut and grooming inspiration.</p>
+</div>
+
+<div class="gallery-grid">
+
+<img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=80"
+alt="Barber working on a haircut" loading="lazy">
+
+<img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80"
+alt="Barber grooming style" loading="lazy">
+
+<img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80"
+alt="Barbershop interior inspiration" loading="lazy">
+
+<img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=800&q=80"
+alt="Haircut inspiration" loading="lazy">
+
+<img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=800&q=80"
+alt="Barber tools" loading="lazy">
+
+<img src="https://images.unsplash.com/photo-1593702288056-fd7b7c3c5b7c?auto=format&fit=crop&w=800&q=80"
+alt="Barber style inspiration" loading="lazy">
+
+</div>
+
+<p class="gallery-note">
+Sample style inspiration photographs. Actual salon photographs can be added later.
+</p>
+
+</div>
+</section>
+
+<!-- BARBERS -->
+
+<section class="section" id="barbers">
+
+<div class="container">
+
+<div class="section-heading">
+<span>Our Team</span>
+<h2>Meet Our <span class="gold">Barbers</span></h2>
+<p>Choose your preferred barber when booking.</p>
+</div>
+
+<div class="barber-grid">
+
+<div class="barber-card">
+<h3>Abba</h3>
+<p>Available for WhatsApp booking.</p>
+<a href="#booking" class="btn btn-outline" data-barber="Abba">Book Abba</a>
+</div>
+
+<div class="barber-card">
+<h3>Usman</h3>
+<p>Available for WhatsApp booking.</p>
+<a href="#booking" class="btn btn-outline" data-barber="Usman">Book Usman</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- BOOKING -->
+
+<section class="section booking" id="booking">
+
+<div class="container">
+
+<div class="section-heading">
+<span>Easy Appointment</span>
+<h2>Book Your <span class="gold">Appointment</span></h2>
+<p>Complete the form and send your request through WhatsApp.</p>
+</div>
+
+<div class="booking-wrapper">
+
+<p>Select your service, preferred barber and appointment time.</p>
+
+<form id="bookingForm">
+
+<div class="form-grid">
+
+<div class="form-group">
+<label for="customerName">Your Name <span class="required">*</span></label>
+<input type="text" id="customerName"
+name="customerName"
+placeholder="Enter your name"
+autocomplete="name" required>
+</div>
+
+<div class="form-group">
+<label for="customerPhone">Phone Number <span class="required">*</span></label>
+<input type="tel" id="customerPhone"
+name="customerPhone"
+placeholder="Your phone number"
+autocomplete="tel"
+inputmode="tel" required>
+</div>
+
+<div class="form-group">
+<label for="service">Choose Service <span class="required">*</span></label>
+
+<select id="service" name="service" required>
+<option value="">Select a service</option>
+<option value="Low Cut — ₦700">Low Cut — ₦700</option>
+<option value="Fade Style — ₦1,000">Fade Style — ₦1,000</option>
+<option value="Kids Cut — ₦600">Kids Cut — ₦600</option>
+<option value="Fade Style — ₦700">Fade Style — ₦700</option>
+<option value="Hair Treatment / Anti-Dandruff Treatment — ₦1,000">Hair Treatment / Anti-Dandruff Treatment — ₦1,000</option>
+</select>
+</div>
+
+<div class="form-group">
+<label for="barber">Choose Barber <span class="required">*</span></label>
+
+<select id="barber" name="barber" required>
+<option value="">Select your barber</option>
+<option value="Abba">Abba</option>
+<option value="Usman">Usman</option>
+</select>
+</div>
+
+<div class="form-group">
+<label for="date">Appointment Date <span class="required">*</span></label>
+<input type="date" id="date" name="date" required>
+</div>
+
+<div class="form-group">
+<label for="time">Appointment Time <span class="required">*</span></label>
+<input type="time" id="time" name="time"
+min="09:00" max="20:30" required>
+</div>
+
+<div class="form-group full">
+<label for="note">Additional Note (Optional)</label>
+<textarea id="note" name="note"
+placeholder="Any special request?"></textarea>
+</div>
+
+</div>
+
+<div class="form-message" id="formMessage"
+role="status" aria-live="polite"></div>
+
+<button type="submit" class="btn btn-gold booking-submit" id="submitBtn">
+Send Booking Request via WhatsApp
+</button>
+
+</form>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section contact" id="contact">
+
+<div class="container">
+
+<div class="section-heading">
+<span>Find Us</span>
+<h2>Contact <span class="gold">Us</span></h2>
+<p>Have a question or want to visit? Reach out to our team.</p>
+</div>
+
+<div class="contact-grid">
+
+<div class="contact-info">
+
+<div class="contact-card">
+<h3>📍 Our Location</h3>
+<p>Hadejia Road, Yankaba Market, Kano State, Nigeria.</p>
+</div>
+
+<div class="contact-card">
+<h3>🕒 Opening Hours</h3>
+<p>Daily: 9:00 AM – 9:00 PM</p>
+</div>
+
+<div class="contact-card">
+<h3>Abba</h3>
+<p>0806 498 0923</p>
+<div class="contact-actions">
+<a href="tel:+2348064980923">Call Abba</a>
+<a href="https://wa.me/2348064980923" target="_blank" rel="noopener">WhatsApp Abba</a>
+</div>
+</div>
+
+<div class="contact-card">
+<h3>Usman</h3>
+<p>0816 727 7535</p>
+<div class="contact-actions">
+<a href="tel:+2348167277535">Call Usman</a>
+<a href="https://wa.me/2348167277535" target="_blank" rel="noopener">WhatsApp Usman</a>
+</div>
+</div>
+
+</div>
+
+<div class="map-card">
+
+<div class="pin">📍</div>
+
+<h3>Visit Our Salon</h3>
+
+<p>
+Hadejia Road, Yankaba Market,<br>
+Kano State, Nigeria.
+</p>
+
+<a class="btn btn-gold"
+href="https://www.google.com/maps/search/?api=1&query=Hadejia+Road+Yankaba+Market+Kano+Nigeria"
+target="_blank" rel="noopener">
+Open Google Maps
+</a>
+
+</div>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+<div class="logo">
+BUKAR AJI
+<small>BARBING SALON</small>
+</div>
+
+<p>Look Sharp. Feel Confident. Stay Classy.</p>
+
+<p>Hadejia Road, Yankaba Market, Kano State, Nigeria.</p>
+
+<p>
+© <span id="year"></span> Bukar Aji Barbing Salon.
+All rights reserved.
+</p>
+
+</div>
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+
+<a class="whatsapp-float"
+href="https://wa.me/2348064980923?text=Hello%20Bukar%20Aji%20Barbing%20Salon.%20I%20would%20like%20to%20make%20an%20enquiry."
+target="_blank" rel="noopener"
+aria-label="Chat with Abba on WhatsApp">
+
+<svg viewBox="0 0 32 32" aria-hidden="true">
+<path d="M16 .5C7.45.5.5 7.4.5 15.95c0 2.72.72 5.37 2.08 7.7L.4 31.5l8.06-2.11a15.4 15.4 0 0 0 7.49 1.94h.01c8.55 0 15.5-6.95 15.5-15.5C31.46 7.3 24.52.5 16 .5zm0 28.2h-.01c-2.29 0-4.53-.62-6.49-1.8l-.47-.28-4.78 1.25 1.28-4.66-.31-.48a12.75 12.75 0 0 1-1.96-6.78C3.26 8.9 8.97 3.2 16 3.2c3.4 0 6.59 1.33 8.99 3.74a12.62 12.62 0 0 1 3.72 8.99c0 7.03-5.72 12.77-12.71 12.77zm6.99-9.55c-.38-.19-2.25-1.11-2.6-1.24-.35-.13-.6-.19-.85.19-.25.38-.98 1.24-1.2 1.5-.22.25-.44.28-.82.09-.38-.19-1.6-.59-3.04-1.88-1.12-.99-1.88-2.21-2.1-2.59-.22-.38-.02-.59.17-.78.17-.17.38-.44.57-.66.19-.22.25-.38.38-.63.13-.25.06-.47-.03-.66-.09-.19-.85-2.05-1.17-2.81-.31-.74-.63-.64-.85-.65h-.72c-.25 0-.66.09-1 .47-.35.38-1.32 1.29-1.32 3.15 0 1.86 1.35 3.66 1.54 3.91.19.25 2.66 4.07 6.45 5.71.9.39 1.6.62 2.14.79.9.29 1.72.25 2.37.15.72-.11 2.25-.92 2.57-1.8.32-.88.32-1.64.22-1.8-.1-.16-.35-.25-.73-.44z"/>
+</svg>
+
+</a>
+
+<script>
+
+/* MOBILE MENU */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+
+    const isOpen = navLinks.classList.toggle("active");
+
+    menuBtn.setAttribute("aria-expanded", isOpen);
+    menuBtn.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+
+    menuBtn.textContent = isOpen ? "×" : "☰";
+
+});
+
+navLinks.querySelectorAll("a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.setAttribute("aria-label", "Open navigation menu");
+        menuBtn.textContent = "☰";
+
+    });
+
+});
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+
+        navLinks.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.textContent = "☰";
+
+    }
+
+});
+
+/* CURRENT YEAR */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+/* DATE RESTRICTIONS */
+
+const dateInput = document.getElementById("date");
+const timeInput = document.getElementById("time");
+
+function getLocalDateString() {
+
+    const now = new Date();
+
+    const year = now.getFullYear();
+    const month = String(now.getMonth() + 1).padStart(2, "0");
+    const day = String(now.getDate()).padStart(2, "0");
+
+    return `${year}-${month}-${day}`;
+
+}
+
+dateInput.min = getLocalDateString();
+
+/* SERVICE SHORTCUTS */
+
+document.querySelectorAll("[data-service]").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        document.getElementById("service").value =
+            link.dataset.service;
+
+    });
+
+});
+
+/* BARBER SHORTCUTS */
+
+document.querySelectorAll("[data-barber]").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        document.getElementById("barber").value =
+            link.dataset.barber;
+
+    });
+
+});
+
+/* WHATSAPP BOOKING */
+
+const barberNumbers = {
+
+    "Abba": "2348064980923",
+    "Usman": "2348167277535"
+
+};
+
+const bookingForm = document.getElementById("bookingForm");
+const formMessage = document.getElementById("formMessage");
+const submitBtn = document.getElementById("submitBtn");
+
+function formatTime(time) {
+
+    const parts = time.split(":");
+
+    let hour = Number(parts[0]);
+    const minute = parts[1];
+
+    const period = hour >= 12 ? "PM" : "AM";
+
+    hour = hour % 12 || 12;
+
+    return `${hour}:${minute} ${period}`;
+
+}
+
+bookingForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    if (submitBtn.disabled) return;
+
+    const name = document.getElementById("customerName").value.trim();
+
+    const phone = document.getElementById("customerPhone").value.trim();
+
+    const service = document.getElementById("service").value;
+
+    const barber = document.getElementById("barber").value;
+
+    const date = dateInput.value;
+
+    const time = timeInput.value;
+
+    const note = document.getElementById("note").value.trim();
+
+    formMessage.textContent = "";
+
+    if (!name || !phone || !service || !barber || !date || !time) {
+
+        formMessage.textContent =
+            "Please complete all required fields.";
+
+        return;
+
+    }
+
+    if (!/^[0-9+\s()-]{7,20}$/.test(phone)) {
+
+        formMessage.textContent =
+            "Please enter a valid phone number.";
+
+        return;
+
+    }
+
+    if (!barberNumbers[barber]) {
+
+        formMessage.textContent =
+            "Please select a valid barber.";
+
+        return;
+
+    }
+
+    if (date < getLocalDateString()) {
+
+        formMessage.textContent =
+            "Please select today or a future date.";
+
+        return;
+
+    }
+
+    if (time < "09:00" || time > "20:30") {
+
+        formMessage.textContent =
+            "Appointments are available between 9:00 AM and 8:30 PM.";
+
+        return;
+
+    }
+
+    const appointmentDate =
+        new Date(date + "T" + time + ":00");
+
+    if (appointmentDate.getTime() <= Date.now()) {
+
+        formMessage.textContent =
+            "Please choose a future appointment time.";
+
+        return;
+
+    }
+
+    const message =
+`Hello ${barber},
+
+I would like to request an appointment at Bukar Aji Barbing Salon.
+
+Name: ${name}
+Phone: ${phone}
+Service: ${service}
+Preferred Barber: ${barber}
+Date: ${date}
+Time: ${formatTime(time)}
+Additional Note: ${note || "None"}
+
+Please confirm if this appointment is available. Thank you.`;
+
+    const whatsappURL =
+        "https://wa.me/" +
+        barberNumbers[barber] +
+        "?text=" +
+        encodeURIComponent(message);
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Opening WhatsApp...";
+
+    const newWindow = window.open(whatsappURL, "_blank");
+
+    if (newWindow) {
+
+        formMessage.textContent =
+            "Your booking message is ready in WhatsApp. Please send it to confirm your appointment.";
+
+    } else {
+
+        formMessage.innerHTML =
+            'WhatsApp did not open automatically. <a href="' +
+            whatsappURL +
+            '" target="_blank" rel="noopener">Tap here to continue to WhatsApp.</a>';
+
+    }
+
+    setTimeout(function() {
+
+        submitBtn.disabled = false;
+
+        submitBtn.textContent =
+            "Send Booking Request via WhatsApp";
+
+    }, 2000);
+
+});
+
+</script>
+
+</body>
+</html>
